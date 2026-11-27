@@ -1,0 +1,13 @@
+{
+  "name": "eletro-urnas",
+  "version": "1.0.0",
+  "description": "Loja ELETRO URNAS: frontend + API Node.js/Express + MySQL",
+  "private": true,
+  "scripts": {
+    "build": "npm ci --prefix backend --omit=dev",
+    "start": "npm run start:producao --prefix backend"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

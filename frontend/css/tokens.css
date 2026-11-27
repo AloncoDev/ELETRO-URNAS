@@ -1,0 +1,84 @@
+
+
+:root {
+  
+  --color-bg:           #000000;
+  --color-surface:      #0a0a0a;
+  --color-surface-2:    #111111;
+  --color-surface-3:    #1a1a1a;
+  --color-border:       rgba(255, 255, 255, 0.07);
+  --color-border-soft:  rgba(255, 255, 255, 0.04);
+
+  --color-white:        #ffffff;
+  --color-white-80:     rgba(255, 255, 255, 0.80);
+  --color-white-60:     rgba(255, 255, 255, 0.60);
+  --color-white-40:     rgba(255, 255, 255, 0.40);
+  --color-white-20:     rgba(255, 255, 255, 0.20);
+  --color-white-08:     rgba(255, 255, 255, 0.08);
+  --color-white-04:     rgba(255, 255, 255, 0.04);
+
+  
+  --color-accent:       #3A8EFF;
+  --color-accent-dim:   rgba(58, 142, 255, 0.15);
+  --color-accent-glow:  rgba(58, 142, 255, 0.35);
+
+  
+  --color-rose:         #FF3A6E;
+  --color-rose-dim:     rgba(255, 58, 110, 0.15);
+
+  
+  --font-display:  'Outfit', sans-serif;
+  --font-body:     'Space Grotesk', sans-serif;
+  --font-mono:     'Space Mono', monospace;
+
+  
+  --fw-thin:       100;
+  --fw-light:      300;
+  --fw-regular:    400;
+  --fw-medium:     500;
+  --fw-semibold:   600;
+  --fw-bold:       700;
+  --fw-extrabold:  800;
+  --fw-black:      900;
+
+  
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+  --space-32:  128px;
+
+  
+  --container-max: 1440px;
+  --container-pad: clamp(20px, 5vw, 80px);
+
+  
+  --radius-sm:  4px;
+  --radius-md:  8px;
+  --radius-lg:  16px;
+  --radius-xl:  24px;
+  --radius-full: 9999px;
+
+  
+  --transition-fast:    150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base:    300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow:    600ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring:  400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  
+  --z-base:     0;
+  --z-content:  10;
+  --z-spotlight: 5;
+  --z-ui:       20;
+  --z-nav:      100;
+  --z-modal:    200;
+  --z-overlay:  300;
+}

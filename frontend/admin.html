@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Administrativo — ELETRO URNAS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body class="admin-body">
+
+  <header class="admin-header">
+    <div class="admin-header__brand">
+      <a href="index.html" class="nav-logo">ELETRO URNAS</a>
+      <span class="admin-header__tag">PAINEL ADMINISTRATIVO</span>
+    </div>
+    <div class="admin-header__user">
+      <span id="admin-user-name">Carregando...</span>
+      <a href="index.html" class="admin-link">Ver loja</a>
+      <button type="button" class="nav-auth-btn" id="btn-admin-logout">Sair</button>
+    </div>
+  </header>
+
+  <nav class="admin-tabs" role="tablist" aria-label="Seções do painel">
+    <button type="button" class="admin-tab is-active" data-secao="resumo" role="tab">Visão geral</button>
+    <button type="button" class="admin-tab" data-secao="produtos" role="tab">Produtos</button>
+    <button type="button" class="admin-tab" data-secao="estoque" role="tab">Estoque</button>
+    <button type="button" class="admin-tab" data-secao="pedidos" role="tab">Pedidos</button>
+  </nav>
+
+  <main class="admin-main">
+    <div class="form-feedback admin-alert" id="admin-alert" role="status" hidden></div>
+
+    <section class="admin-section" id="secao-resumo">
+      <div class="admin-kpis" id="admin-kpis"></div>
+      <div class="admin-panel">
+        <h2 class="admin-panel__title">Produtos que precisam de atenção</h2>
+        <p class="admin-panel__hint">Estoque baixo = saldo menor ou igual ao estoque mínimo definido no produto.</p>
+        <div class="admin-table-wrap" id="admin-alertas-estoque"></div>
+      </div>
+    </section>
+
+    <section class="admin-section" id="secao-produtos" hidden>
+      <div class="admin-panel">
+        <h2 class="admin-panel__title" id="form-produto-titulo">Cadastrar produto</h2>
+        <form class="admin-form" id="form-produto" novalidate>
+          <input type="hidden" name="codigo" />
+          <label class="form-field admin-form__wide">
+            <span>Nome *</span>
+            <input type="text" name="nome" maxlength="120" required />
+          </label>
+          <label class="form-field">
+            <span>Categoria *</span>
+            <select name="categoriaId" id="select-categoria" required></select>
+          </label>
+          <label class="form-field">
+            <span>Preço (R$) *</span>
+            <input type="number" name="preco" min="0.01" step="0.01" required />
+          </label>
+          <label class="form-field" id="campo-estoque-inicial">
+            <span>Estoque inicial</span>
+            <input type="number" name="estoque" min="0" step="1" value="0" />
+          </label>
+          <label class="form-field">
+            <span>Estoque mínimo</span>
+            <input type="number" name="estoqueMinimo" min="0" step="1" value="3" />
+          </label>
+          <div class="admin-upload admin-form__wide">
+            <img src="assets/favicon.jpg" alt="" class="admin-upload__preview" id="preview-imagem" hidden />
+            <label class="btn-admin-ghost admin-upload__btn">
+              <input type="file" id="input-upload" accept="image/png,image/jpeg,image/webp" hidden />
+              Enviar imagem do computador
+            </label>
+            <span class="admin-panel__hint" id="upload-status">PNG, JPG ou WEBP de até 2 MB.</span>
+          </div>
+          <label class="form-field admin-form__wide">
+            <span>Imagem * (preenchida pelo envio, ou caminho assets/... ou URL https)</span>
+            <input type="text" name="imagem" list="lista-imagens" required />
+            <datalist id="lista-imagens">
+              <option value="assets/iphone.png"></option>
+              <option value="assets/macbook.png"></option>
+              <option value="assets/airpods.png"></option>
+              <option value="assets/ipad.jpg"></option>
+              <option value="assets/watch.jpg"></option>
+              <option value="assets/carregador.png"></option>
+              <option value="assets/iphone-fold.png"></option>
+              <option value="assets/cabo-usbc.svg"></option>
+              <option value="assets/capa-magsafe.svg"></option>
+              <option value="assets/pelicula.svg"></option>
+            </datalist>
+          </label>
+          <label class="form-field admin-form__wide">
+            <span>Descrição</span>
+            <textarea name="descricao" rows="3" maxlength="2000"></textarea>
+          </label>
+          <label class="form-field admin-form__wide">
+            <span>Especificações (uma por linha)</span>
+            <textarea name="specs" rows="3"></textarea>
+          </label>
+          <label class="admin-check">
+            <input type="checkbox" name="destaque" />
+            <span>Exibir como destaque no catálogo</span>
+          </label>
+          <div class="admin-form__actions admin-form__wide">
+            <button type="submit" class="btn-admin-primary" id="btn-salvar-produto">Cadastrar produto</button>
+            <button type="button" class="btn-admin-ghost" id="btn-cancelar-edicao" hidden>Cancelar edição</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-panel">
+        <div class="admin-panel__row">
+          <h2 class="admin-panel__title">Produtos cadastrados</h2>
+          <input type="search" class="admin-search" id="busca-produtos-admin" placeholder="Buscar por nome..." />
+        </div>
+        <div class="admin-table-wrap" id="tabela-produtos"></div>
+      </div>
+    </section>
+
+    <section class="admin-section" id="secao-estoque" hidden>
+      <div class="admin-panel">
+        <h2 class="admin-panel__title">Registrar movimentação</h2>
+        <form class="admin-form" id="form-movimentacao" novalidate>
+          <label class="form-field admin-form__wide">
+            <span>Produto *</span>
+            <select name="produtoId" id="select-produto-mov" required></select>
+          </label>
+          <label class="form-field">
+            <span>Tipo *</span>
+            <select name="tipo" id="select-tipo-mov">
+              <option value="entrada">Entrada (reposição)</option>
+              <option value="saida">Saída administrativa</option>
+              <option value="ajuste">Ajuste de inventário</option>
+            </select>
+          </label>
+          <label class="form-field">
+            <span id="label-quantidade-mov">Quantidade a adicionar *</span>
+            <input type="number" name="quantidade" min="0" step="1" required />
+          </label>
+          <label class="form-field admin-form__wide">
+            <span id="label-motivo-mov">Motivo (opcional na entrada)</span>
+            <input type="text" name="motivo" maxlength="255" />
+          </label>
+          <p class="admin-panel__hint admin-form__wide" id="saldo-atual-mov"></p>
+          <div class="admin-form__actions admin-form__wide">
+            <button type="submit" class="btn-admin-primary">Registrar movimentação</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-panel">
+        <div class="admin-panel__row">
+          <h2 class="admin-panel__title">Histórico de movimentações</h2>
+          <div class="admin-filters">
+            <select id="filtro-mov-produto" class="admin-search"></select>
+            <select id="filtro-mov-tipo" class="admin-search">
+              <option value="">Todos os tipos</option>
+              <option value="entrada">Entradas</option>
+              <option value="saida">Saídas</option>
+              <option value="ajuste">Ajustes</option>
+            </select>
+          </div>
+        </div>
+        <div class="admin-table-wrap" id="tabela-movimentacoes"></div>
+      </div>
+    </section>
+
+    <section class="admin-section" id="secao-pedidos" hidden>
+      <div class="admin-panel">
+        <div class="admin-panel__row">
+          <h2 class="admin-panel__title">Pedidos de todos os clientes</h2>
+          <select id="filtro-pedidos-situacao" class="admin-search">
+            <option value="">Todas as situações</option>
+            <option value="Confirmado">Confirmado</option>
+            <option value="Em separação">Em separação</option>
+            <option value="Enviado">Enviado</option>
+            <option value="Entregue">Entregue</option>
+            <option value="Cancelado">Cancelado</option>
+          </select>
+        </div>
+        <div class="admin-table-wrap" id="tabela-pedidos"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast-notification" id="toast-notification" role="status" aria-live="polite">
+    <div class="toast-icon"></div>
+    <div class="toast-content">
+      <div class="toast-title">ELETRO URNAS</div>
+      <div class="toast-text" id="toast-text"></div>
+    </div>
+  </div>
+
+  <script src="js/api.js" defer></script>
+  <script src="js/logico.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</body>
+</html>

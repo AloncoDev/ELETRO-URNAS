@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELETRO URNAS — Qualidade e Novidades em Um Lugar Só</title>
+  <meta name="description" content="ELETRO URNAS: A loja premium de eletrônicos. Smartphones, gadgets e as últimas novidades tecnológicas com qualidade garantida." />
+  <meta name="keywords" content="eletrônicos, iPhone, smartphones, gadgets, tecnologia, ELETRO URNAS" />
+  <meta property="og:title" content="ELETRO URNAS — Qualidade e Novidades em Um Lugar Só" />
+  <meta property="og:description" content="A loja premium de eletrônicos. Smartphones, gadgets e as últimas novidades tecnológicas." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="shortcut icon" href="assets/favicon.jpg" type="image/jpeg" />
+  <link rel="icon" href="assets/favicon.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#catalogo" class="bf-bar" id="bf-bar" hidden>
+    <span class="bf-bar__tag">BLACK FRIDAY</span>
+    <span class="bf-bar__text"><strong id="bf-bar-taxa">20% OFF</strong> em compras a partir de <strong id="bf-bar-minimo">R$ 300</strong></span>
+    <span class="bf-bar__timer">Termina em <strong id="bf-bar-timer">--</strong></span>
+  </a>
+
+
+  <section id="hero" class="hero" aria-label="Hero principal ELETRO URNAS">
+
+
+    <nav class="hero-nav" role="navigation" aria-label="Navegação principal">
+      <div class="nav-left">
+        <span class="nav-logo" id="nav-logo">ELETRO URNAS</span>
+      </div>
+      <ul class="nav-links" role="list">
+        <li><a href="#hero" class="nav-link nav-link--active" id="nav-home">Home</a></li>
+        <li><a href="#showcase" class="nav-link" id="nav-showcase">Aparelhos</a></li>
+        <li><a href="#catalogo" class="nav-link" id="nav-catalog">Catálogo</a></li>
+        <li><a href="#loja" class="nav-link" id="nav-store">A Loja</a></li>
+        <li><a href="#footer" class="nav-link" id="nav-contact">Contato</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="nav-icon-btn" id="btn-search" aria-label="Buscar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="nav-icon-btn" id="btn-cart" aria-label="Carrinho">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <div class="nav-user" id="nav-user">
+          <button class="nav-auth-btn" id="btn-open-auth" type="button">Entrar</button>
+        </div>
+        <button class="nav-hamburger" id="btn-hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+
+    <div class="hero-content" id="hero-content">
+
+      <div class="hero-tag" id="hero-tag">
+        <span class="hero-tag__dot"></span>
+        <span class="hero-tag__text">LANÇAMENTO EXCLUSIVO</span>
+      </div>
+
+
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-title__line" data-line="1">ELETRO</span>
+        <span class="hero-title__line" data-line="2">URNAS</span>
+      </h1>
+
+
+      <div class="hero-bottom" id="hero-bottom">
+        <div class="hero-bottom__left">
+          <p class="hero-subtitle" id="hero-subtitle">NOVO IPHONE DUO</p>
+          <p class="hero-desc" id="hero-desc">QUALIDADE E NOVIDADES EM UM LUGAR SÓ.</p>
+        </div>
+        <div class="hero-bottom__right">
+          <a href="#showcase" class="hero-cta hero-cta--primary" id="cta-aparelhos">
+            <span>Explorar APARELHOS</span>
+            <svg class="cta-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#loja" class="hero-cta hero-cta--secondary" id="cta-loja">
+            <span>Conhecer A LOJA</span>
+            <svg class="cta-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+
+      <div class="hero-meta hero-meta--tl" id="hero-meta-tl" aria-hidden="true">
+        <span class="meta-label">TECH</span>
+        <span class="meta-num">001</span>
+      </div>
+      <div class="hero-meta hero-meta--br" id="hero-meta-br" aria-hidden="true">
+        <span class="meta-label">2026</span>
+      </div>
+    </div>
+
+
+    <div class="hero-spotlight" id="hero-spotlight" aria-hidden="true">
+      <img
+        src="assets/iphone-fold.png"
+        alt="iPhone dobrável"
+        class="spotlight-image"
+        id="spotlight-image"
+        draggable="false"
+      />
+    </div>
+
+
+    <div class="hero-scroll-indicator" id="hero-scroll-indicator" aria-hidden="true">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">SCROLL</span>
+    </div>
+
+  </section>
+
+
+  <section id="showcase" class="showcase" aria-label="Apresentação do iPhone Duo">
+    <div class="showcase-glow-bg" aria-hidden="true"></div>
+
+    <div class="showcase-header">
+      <div class="showcase-badge">
+        <span class="pulse-dot"></span>
+        <span>NOVA GERAÇÃO // DOBRÁVEL</span>
+      </div>
+      <h2 class="showcase-title">
+        <span>IPHONE DUO</span>
+        <span class="showcase-title__sub">DUAS TELAS. UM SÓ IPHONE.</span>
+      </h2>
+      <p class="showcase-lead">
+        Fechado, é um iPhone compacto. Aberto, vira uma tela de 7,8" para trabalhar, assistir e jogar. Dobradiça em titânio, chip A19 Pro e câmera dupla de 48MP em um corpo de apenas 4,5 mm quando aberto.
+      </p>
+    </div>
+
+    <div class="showcase-main-stage">
+
+      <div class="showcase-col showcase-col--left">
+        <div class="feat-card" data-feat="chip">
+          <div class="feat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <div class="feat-body">
+            <span class="feat-tag">CHIP A19 PRO</span>
+            <h3 class="feat-title">Desempenho para Duas Telas</h3>
+            <p class="feat-desc">CPU de 6 núcleos e GPU com Ray Tracing que alternam entre os modos fechado e aberto sem perder o ritmo.</p>
+          </div>
+        </div>
+        <div class="feat-card" data-feat="battery">
+          <div class="feat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="6" width="18" height="12" rx="2" ry="2"/><line x1="23" y1="13" x2="23" y2="11"/></svg>
+          </div>
+          <div class="feat-body">
+            <span class="feat-tag">BATERIA DUPLA</span>
+            <h3 class="feat-title">Até 30 Horas</h3>
+            <p class="feat-desc">Duas células, uma em cada metade do aparelho, garantem o dia inteiro mesmo com a tela grande aberta. Recarga MagSafe de 30W.</p>
+          </div>
+        </div>
+        <div class="feat-card" data-feat="body">
+          <div class="feat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="feat-body">
+            <span class="feat-tag">ENGENHARIA</span>
+            <h3 class="feat-title">Dobradiça em Titânio</h3>
+            <p class="feat-desc">Testada para mais de 500 mil aberturas, fecha sem vãos e deixa a dobra da tela praticamente invisível.</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="showcase-phone-center" id="showcase-phone-center">
+        <div class="phone-pedestal-light" aria-hidden="true"></div>
+        <div class="phone-model-wrap">
+          <img
+            src="assets/iphone-fold.png"
+            alt="iPhone Duo aberto, com a traseira e a tela interna dobrável"
+            class="showcase-phone-img showcase-phone-img--duo"
+            id="showcase-phone-img"
+          />
+
+          <div class="hotspot hotspot--camera" style="top: 14%; left: 20%;">
+            <button class="hotspot-btn" aria-label="Detalhes da Câmera">
+              <span class="hotspot-ring"></span>
+              <span class="hotspot-core"></span>
+            </button>
+            <div class="hotspot-tooltip">
+              <strong>Câmera Dupla 48MP</strong>
+              <span>Grande-angular e ultra-angular com Modo Cinema 4K</span>
+            </div>
+          </div>
+
+          <div class="hotspot hotspot--action" style="top: 50%; left: 48%;">
+            <button class="hotspot-btn" aria-label="Dobradiça">
+              <span class="hotspot-ring"></span>
+              <span class="hotspot-core"></span>
+            </button>
+            <div class="hotspot-tooltip">
+              <strong>Dobradiça em Titânio</strong>
+              <span>Abre e fecha sem vãos, com a dobra quase invisível</span>
+            </div>
+          </div>
+
+          <div class="hotspot hotspot--screen" style="top: 62%; right: 20%;">
+            <button class="hotspot-btn" aria-label="Tela interna dobrável">
+              <span class="hotspot-ring"></span>
+              <span class="hotspot-core"></span>
+            </button>
+            <div class="hotspot-tooltip">
+              <strong>Tela Dobrável 7.8"</strong>
+              <span>OLED ProMotion 120Hz que vira um tablet quando aberto</span>
+            </div>
+          </div>
+        </div>
+        <div class="phone-pedestal-reflection" aria-hidden="true"></div>
+      </div>
+
+
+      <div class="showcase-col showcase-col--right">
+        <div class="feat-card" data-feat="camera">
+          <div class="feat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          </div>
+          <div class="feat-body">
+            <span class="feat-tag">CÂMERA</span>
+            <h3 class="feat-title">Dupla 48MP</h3>
+            <p class="feat-desc">Use a tela externa como visor e fotografe com a câmera principal até nas selfies, com a mesma qualidade da traseira.</p>
+          </div>
+        </div>
+        <div class="feat-card" data-feat="display">
+          <div class="feat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <div class="feat-body">
+            <span class="feat-tag">DUAS TELAS</span>
+            <h3 class="feat-title">5.5” Fechado · 7.8” Aberto</h3>
+            <p class="feat-desc">Os apps continuam de onde pararam ao abrir o aparelho, com duas janelas lado a lado na tela grande.</p>
+          </div>
+        </div>
+        <div class="feat-card" data-feat="connectivity">
+          <div class="feat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <div class="feat-body">
+            <span class="feat-tag">CONECTIVIDADE</span>
+            <h3 class="feat-title">Wi-Fi 7 & SOS Satélite</h3>
+            <p class="feat-desc">Downloads gigabit instantâneos e comunicação bidirecional de emergência sem necessidade de sinal celular.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="showcase-action-bar">
+      <div class="showcase-price-box">
+        <span class="spb-label">A partir de</span>
+        <span class="spb-price" id="showcase-price">R$ 16.999</span>
+        <span class="spb-installments">Garantia oficial e pronta entrega</span>
+      </div>
+      <div class="showcase-actions">
+        <button class="btn-buy-showcase" id="btn-buy-hero-phone" data-codigo="12">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span>ADQUIRIR IPHONE DUO</span>
+        </button>
+        <a href="#catalogo" class="btn-explore-all">
+          <span>VER OUTROS APARELHOS</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="catalogo" class="catalogo-section" aria-label="Catálogo completo ELETRO URNAS">
+    <div class="catalogo-header">
+      <div class="catalogo-eyebrow">
+        <span>— ECOSSISTEMA ELETRO URNAS</span>
+        <span class="catalogo-count" id="catalog-count">CARREGANDO CATÁLOGO...</span>
+      </div>
+      <h2 class="catalogo-title">
+        <span>DISPOSITIVOS QUE</span>
+        <span class="catalogo-title__accent">DEFINEM O PADRÃO</span>
+      </h2>
+      <p class="catalogo-sub">
+        Explore nossa seleção rigorosa dos aparelhos mais desejados do mundo. Todos originais, lacrados e com suporte técnico dedicado.
+      </p>
+
+
+      <div class="catalogo-toolbar">
+        <div class="catalog-search-wrap">
+          <svg class="search-input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input type="text" id="catalog-search-input" class="catalog-search-input" placeholder="Pesquisar produto pelo nome..." autocomplete="off" />
+          <button id="catalog-search-clear" class="search-clear-btn" aria-label="Limpar busca" style="display: none;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+
+        <label class="catalog-sort">
+          <span>Ordenar por</span>
+          <select id="catalog-sort">
+            <option value="relevancia">Destaques</option>
+            <option value="menor-preco">Menor preço</option>
+            <option value="maior-preco">Maior preço</option>
+            <option value="nome">Nome (A–Z)</option>
+          </select>
+        </label>
+
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filtro de categorias">
+          <button class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">TODOS</button>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="product-grid" id="product-grid">
+
+    </div>
+  </section>
+
+
+  <section id="loja" class="store-experience" aria-label="A Loja Eletro Urnas">
+    <div class="store-bg-layer" aria-hidden="true">
+      <img src="assets/store-bg.jpg" alt="Ambiente Loja Eletro Urnas" class="store-bg-img" />
+      <div class="store-overlay"></div>
+    </div>
+
+    <div class="store-content">
+      <span class="store-eyebrow">— A EXPERIÊNCIA ELETRO URNAS</span>
+      <h2 class="store-title">TECNOLOGIA ELEVADA À ARTE</h2>
+      <p class="store-desc">
+        Mais do que comercializar tecnologia, proporcionamos uma experiência de alta curadoria. Cada dispositivo entregue passa por uma rigorosa conferência de autenticidade, com atendimento personalizado antes, durante e após a compra.
+      </p>
+
+      <div class="store-pillars">
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="pillar-title">100% Lacrado & Oficial</h3>
+          <p class="pillar-text">Produtos genuínos, homologados e com garantia global de fábrica de 1 ano válida em qualquer autorizada Apple.</p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <h3 class="pillar-title">Envio Blindado Express</h3>
+          <p class="pillar-text">Despacho em até 24 horas úteis com rastreamento em tempo real e seguro total contra perdas ou danos.</p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <h3 class="pillar-title">Atendimento Concierge</h3>
+          <p class="pillar-text">Consultores prontos para tirar dúvidas, auxiliar na escolha do modelo ideal e acompanhar todo o seu pós-venda.</p>
+        </div>
+      </div>
+
+      <div class="store-cta-box">
+        <a href="https://wa.me/?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20produtos%20da%20Eletro%20Urnas" target="_blank" rel="noopener" class="btn-store-whatsapp" id="btn-whatsapp-hero">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>FALAR COM UM ESPECIALISTA VIA WHATSAPP</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <footer id="footer" class="footer" role="contentinfo" aria-label="Rodapé ELETRO URNAS">
+
+    <div class="footer-inner">
+
+
+      <div class="footer-brand" id="footer-brand">
+        <span class="footer-brand__text">ELETRO<br/>URNAS</span>
+        <p class="footer-brand__statement">
+          Tecnologia que transforma.<br/>
+          Qualidade que permanece.
+        </p>
+      </div>
+
+
+      <div class="footer-links-wrap" id="footer-links-wrap">
+        <div class="footer-col" id="footer-col-nav">
+          <span class="footer-col__title">NAVEGAÇÃO</span>
+          <ul role="list">
+            <li><a href="#hero" class="footer-link" id="fl-home">Início</a></li>
+            <li><a href="#showcase" class="footer-link" id="fl-showcase">iPhone Duo</a></li>
+            <li><a href="#catalogo" class="footer-link" id="fl-catalog">Catálogo Completo</a></li>
+            <li><a href="#loja" class="footer-link" id="fl-story">A Experiência Loja</a></li>
+          </ul>
+        </div>
+        <div class="footer-col" id="footer-col-products">
+          <span class="footer-col__title">DISPOSITIVOS</span>
+          <ul role="list">
+            <li><a href="#catalogo" class="footer-link footer-filter-link" data-filter="smartphones" id="fl-phones">Smartphones (iPhone)</a></li>
+            <li><a href="#catalogo" class="footer-link footer-filter-link" data-filter="computadores" id="fl-computers">MacBooks & iMacs</a></li>
+            <li><a href="#catalogo" class="footer-link footer-filter-link" data-filter="audio" id="fl-audio">AirPods & Fones</a></li>
+            <li><a href="#catalogo" class="footer-link footer-filter-link" data-filter="tablets" id="fl-tablets">iPads & Acessórios</a></li>
+          </ul>
+        </div>
+        <div class="footer-col" id="footer-col-social">
+          <span class="footer-col__title">ATENDIMENTO & REDES</span>
+          <ul role="list">
+            <li>
+              <a href="https://wa.me/?text=Ol%C3%A1%2C%20gostaria%20de%20um%20atendimento%20Eletro%20Urnas" target="_blank" rel="noopener" class="footer-link footer-link--social" id="fl-whatsapp" aria-label="WhatsApp ELETRO URNAS">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                WhatsApp Oficial
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer-link footer-link--social" id="fl-instagram" aria-label="Instagram ELETRO URNAS">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                @eletro.urnas
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer-link footer-link--social" id="fl-tiktok" aria-label="TikTok ELETRO URNAS">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.73a8.18 8.18 0 0 0 4.78 1.52V6.79a4.85 4.85 0 0 1-1.01-.1z"/></svg>
+                TikTok Eletro Urnas
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer-link footer-link--social" id="fl-youtube" aria-label="YouTube ELETRO URNAS">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+                Canal YouTube
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+
+      <div class="footer-divider" aria-hidden="true"></div>
+
+
+      <div class="footer-bottom" id="footer-bottom">
+        <p class="footer-copyright" id="footer-copyright">
+          © 2026 ELETRO URNAS. Todos os direitos reservados.
+        </p>
+        <div class="footer-bottom__links">
+          <a href="#" class="footer-bottom__link" id="fl-privacy">Privacidade</a>
+          <a href="#" class="footer-bottom__link" id="fl-terms">Termos & Garantias</a>
+        </div>
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <div class="product-modal" id="product-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="product-modal__backdrop" id="modal-backdrop"></div>
+    <div class="product-modal__content" id="modal-content">
+      <button class="product-modal__close" id="modal-close" aria-label="Fechar modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="product-modal__body" id="modal-body">
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="toast-notification" id="toast-notification" role="status" aria-live="polite">
+    <div class="toast-icon" aria-hidden="true"></div>
+    <div class="toast-content">
+      <div class="toast-title" id="toast-title"></div>
+      <div class="toast-text" id="toast-text"></div>
+    </div>
+    <button type="button" class="toast-close" id="toast-close" aria-label="Fechar aviso">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Menu mobile">
+    <button class="mobile-menu__close" id="btn-mobile-close" aria-label="Fechar menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <ul class="mobile-menu__links" role="list">
+      <li><a href="#hero" class="mm-link" id="mm-home">Home</a></li>
+      <li><a href="#showcase" class="mm-link" id="mm-showcase">Aparelhos</a></li>
+      <li><a href="#catalogo" class="mm-link" id="mm-catalog">Catálogo</a></li>
+      <li><a href="#loja" class="mm-link" id="mm-store">A Loja</a></li>
+      <li><a href="#footer" class="mm-link" id="mm-contact">Contato</a></li>
+      <li><a href="#" class="mm-link" id="mm-auth">Entrar / Cadastrar</a></li>
+      <li><a href="#" class="mm-link" id="mm-orders" hidden>Meus Pedidos</a></li>
+      <li><a href="#" class="mm-link" id="mm-account" hidden>Minha Conta</a></li>
+      <li><a href="admin.html" class="mm-link" id="mm-admin" hidden>Painel Admin</a></li>
+      <li><a href="#" class="mm-link" id="mm-logout" hidden>Sair</a></li>
+    </ul>
+  </div>
+
+
+  <div class="cart-drawer-backdrop" id="cart-drawer-backdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Carrinho de compras">
+    <div class="cart-drawer__header">
+      <div class="cart-drawer__title-wrap">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <h2 class="cart-drawer__title">Seu Carrinho</h2>
+        <span class="cart-drawer__count" id="cart-drawer-count">(0)</span>
+      </div>
+      <button class="cart-drawer__close" id="btn-close-cart" aria-label="Fechar carrinho">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+
+    <div class="cart-drawer__body" id="cart-drawer-body">
+
+    </div>
+
+
+    <div class="cart-drawer__footer" id="cart-drawer-footer">
+      <div class="cart-discount-banner" id="cart-discount-banner">
+
+      </div>
+
+
+      <div class="cart-coupon-box" id="cart-coupon-box">
+        <div class="cart-coupon-input-group">
+          <svg class="cart-coupon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+          <input type="text" id="cart-coupon-input" class="cart-coupon-input" placeholder="Cupom (ex: ORELHA10)" aria-label="Código do cupom de desconto" autocomplete="off" />
+          <button type="button" id="btn-apply-coupon" class="btn-apply-coupon">Aplicar</button>
+        </div>
+        <div class="cart-coupon-feedback" id="cart-coupon-feedback" style="display: none;"></div>
+      </div>
+
+      <div class="cart-summary-rows">
+        <div class="cart-summary-row">
+          <span class="cart-summary-label">Itens no Carrinho</span>
+          <span class="cart-summary-val" id="cart-summary-qty">0 itens</span>
+        </div>
+        <div class="cart-summary-row">
+          <span class="cart-summary-label">Subtotal</span>
+          <span class="cart-summary-val" id="cart-summary-subtotal">R$ 0,00</span>
+        </div>
+        <div class="cart-summary-row cart-summary-row--discount" id="cart-summary-discount-row" style="display: none;">
+          <span class="cart-summary-label">Desconto (10%)</span>
+          <span class="cart-summary-val text-accent" id="cart-summary-discount">- R$ 0,00</span>
+        </div>
+        <div class="cart-summary-row cart-summary-row--total">
+          <span class="cart-summary-label">Valor Final</span>
+          <span class="cart-summary-val" id="cart-summary-total">R$ 0,00</span>
+        </div>
+      </div>
+      <div class="cart-drawer__actions">
+        <button class="btn-checkout" id="btn-checkout">
+          <span>FINALIZAR COMPRA</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn-clear-cart" id="btn-clear-cart">Esvaziar Carrinho</button>
+      </div>
+    </div>
+  </aside>
+
+
+  <div class="checkout-modal" id="checkout-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="checkout-modal__backdrop" id="checkout-modal-backdrop"></div>
+    <div class="checkout-modal__content">
+      <button class="checkout-modal__close" id="btn-close-checkout" aria-label="Fechar resumo">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="checkout-modal__header">
+        <span class="checkout-modal__eyebrow">— RESUMO DO PEDIDO</span>
+        <h2 class="checkout-modal__title">Confirmar Compra</h2>
+        <p class="checkout-modal__subtitle">Verifique os produtos escolhidos e as condições antes da confirmação final.</p>
+      </div>
+
+      <div class="checkout-modal__items" id="checkout-items-list">
+
+      </div>
+
+      <div class="checkout-modal__totals" id="checkout-totals-box">
+
+      </div>
+
+      <form class="checkout-address" id="form-endereco" novalidate>
+        <span class="payment-title">Endereço de entrega:</span>
+        <div class="checkout-address__grid">
+          <label class="form-field checkout-address__cep">
+            <span>CEP *</span>
+            <input type="text" name="cep" inputmode="numeric" maxlength="9" placeholder="00000-000" autocomplete="postal-code" />
+          </label>
+          <span class="checkout-address__status" id="cep-status"></span>
+          <label class="form-field checkout-address__wide">
+            <span>Rua / Logradouro *</span>
+            <input type="text" name="logradouro" maxlength="160" autocomplete="address-line1" />
+          </label>
+          <label class="form-field">
+            <span>Número *</span>
+            <input type="text" name="numero" maxlength="20" />
+          </label>
+          <label class="form-field">
+            <span>Complemento</span>
+            <input type="text" name="complemento" maxlength="80" autocomplete="address-line2" />
+          </label>
+          <label class="form-field">
+            <span>Bairro *</span>
+            <input type="text" name="bairro" maxlength="80" />
+          </label>
+          <label class="form-field">
+            <span>Cidade *</span>
+            <input type="text" name="cidade" maxlength="80" autocomplete="address-level2" />
+          </label>
+          <label class="form-field">
+            <span>UF *</span>
+            <input type="text" name="uf" maxlength="2" autocomplete="address-level1" />
+          </label>
+        </div>
+      </form>
+
+      <div class="form-feedback" id="checkout-feedback" role="alert" hidden></div>
+
+      <div class="checkout-modal__payment">
+        <span class="payment-title">Método de Pagamento Simulado:</span>
+        <div class="payment-options">
+          <label class="payment-option is-selected">
+            <input type="radio" name="payment-method" value="pix" checked />
+            <span>Pix Instantâneo (Aprovação imediata)</span>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="payment-method" value="cartao" />
+            <span>Cartão de Crédito (À vista)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="checkout-modal__actions">
+        <button class="btn-confirm-order" id="btn-confirm-order">Confirmar e Finalizar Pedido</button>
+        <button class="btn-cancel-order" id="btn-cancel-order">Retornar ao Carrinho</button>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="success-modal" id="success-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="success-modal__backdrop" id="success-modal-backdrop"></div>
+    <div class="success-modal__content">
+      <div class="success-icon-wrap">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h2 class="success-modal__title">Compra Concluída com Sucesso!</h2>
+      <p class="success-modal__subtitle">Seu pedido foi registrado e os produtos foram reservados com segurança.</p>
+      <div class="success-order-box" id="success-order-box">
+
+      </div>
+      <button class="btn-success-close" id="btn-close-success">Continuar Comprando</button>
+    </div>
+  </div>
+
+  <div class="checkout-modal auth-modal" id="auth-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="checkout-modal__backdrop" id="auth-modal-backdrop"></div>
+    <div class="checkout-modal__content auth-modal__content">
+      <button class="checkout-modal__close" id="btn-close-auth" aria-label="Fechar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="checkout-modal__header">
+        <span class="checkout-modal__eyebrow">— SUA CONTA ELETRO URNAS</span>
+        <h2 class="checkout-modal__title" id="auth-modal-title">Entrar</h2>
+      </div>
+
+      <div class="auth-notice" id="auth-notice" hidden>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <span>É necessário fazer login para finalizar a compra. Seu carrinho será mantido.</span>
+      </div>
+
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="auth-tab is-active" data-auth-tab="login" role="tab" aria-selected="true">Entrar</button>
+        <button type="button" class="auth-tab" data-auth-tab="cadastro" role="tab" aria-selected="false">Criar conta</button>
+      </div>
+
+      <div class="form-feedback" id="auth-feedback" role="alert" hidden></div>
+
+      <form class="auth-form" id="form-login" novalidate>
+        <label class="form-field">
+          <span>E-mail</span>
+          <input type="email" name="email" autocomplete="email" required />
+        </label>
+        <label class="form-field">
+          <span>Senha</span>
+          <input type="password" name="senha" autocomplete="current-password" required />
+        </label>
+        <button type="submit" class="btn-confirm-order">Entrar</button>
+      </form>
+
+      <form class="auth-form" id="form-cadastro" novalidate hidden>
+        <label class="form-field">
+          <span>Nome completo</span>
+          <input type="text" name="nome" autocomplete="name" required />
+        </label>
+        <label class="form-field">
+          <span>E-mail</span>
+          <input type="email" name="email" autocomplete="email" required />
+        </label>
+        <label class="form-field">
+          <span>Senha (mínimo 6 caracteres)</span>
+          <input type="password" name="senha" autocomplete="new-password" minlength="6" required />
+        </label>
+        <label class="form-field">
+          <span>Confirmação da senha</span>
+          <input type="password" name="confirmacaoSenha" autocomplete="new-password" required />
+        </label>
+        <button type="submit" class="btn-confirm-order">Criar conta</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="checkout-modal orders-modal" id="orders-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="orders-modal-title">
+    <div class="checkout-modal__backdrop" id="orders-modal-backdrop"></div>
+    <div class="checkout-modal__content orders-modal__content">
+      <button class="checkout-modal__close" id="btn-close-orders" aria-label="Fechar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="checkout-modal__header">
+        <span class="checkout-modal__eyebrow">— HISTÓRICO</span>
+        <h2 class="checkout-modal__title" id="orders-modal-title">Meus Pedidos</h2>
+      </div>
+      <div class="orders-list" id="orders-list"></div>
+    </div>
+  </div>
+
+  <div class="checkout-modal account-modal" id="account-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="account-modal-title">
+    <div class="checkout-modal__backdrop" id="account-modal-backdrop"></div>
+    <div class="checkout-modal__content account-modal__content">
+      <button class="checkout-modal__close" id="btn-close-account" aria-label="Fechar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="checkout-modal__header">
+        <span class="checkout-modal__eyebrow">— SUA CONTA</span>
+        <h2 class="checkout-modal__title" id="account-modal-title">Minha conta</h2>
+      </div>
+
+      <div class="account-profile">
+        <span class="account-profile__avatar" id="account-avatar">?</span>
+        <div class="account-profile__info">
+          <strong id="account-nome">—</strong>
+          <span id="account-email"></span>
+        </div>
+      </div>
+
+      <div class="account-stats">
+        <div class="account-stat">
+          <span class="account-stat__label">Cliente desde</span>
+          <strong class="account-stat__value" id="account-desde">—</strong>
+        </div>
+        <div class="account-stat">
+          <span class="account-stat__label">Pedidos</span>
+          <strong class="account-stat__value" id="account-pedidos">—</strong>
+        </div>
+      </div>
+
+      <div class="form-feedback" id="account-feedback" role="alert" hidden></div>
+
+      <form class="auth-form account-section" id="form-conta" novalidate>
+        <span class="account-section__title"><span>01</span> Dados pessoais</span>
+        <label class="form-field">
+          <span>Nome completo</span>
+          <input type="text" name="nome" autocomplete="name" required />
+        </label>
+        <label class="form-field">
+          <span>E-mail</span>
+          <input type="email" name="email" autocomplete="email" required />
+        </label>
+        <button type="submit" class="hero-cta hero-cta--primary account-section__btn">Salvar dados</button>
+      </form>
+
+      <form class="auth-form account-section" id="form-senha" novalidate>
+        <span class="account-section__title"><span>02</span> Segurança</span>
+        <label class="form-field">
+          <span>Senha atual</span>
+          <input type="password" name="senhaAtual" autocomplete="current-password" required />
+        </label>
+        <label class="form-field">
+          <span>Nova senha (mínimo 6 caracteres)</span>
+          <input type="password" name="novaSenha" autocomplete="new-password" required />
+        </label>
+        <label class="form-field">
+          <span>Confirmação da nova senha</span>
+          <input type="password" name="confirmacaoSenha" autocomplete="new-password" required />
+        </label>
+        <button type="submit" class="hero-cta hero-cta--secondary account-section__btn">Alterar senha</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/api.js" defer></script>
+  <script src="js/logico.js" defer></script>
+  <script src="js/ui.js" defer></script>
+</body>
+</html>
+
